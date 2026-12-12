@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimitos · Privacidad</title>
+<style>
+/* VOICE: claro y tranquilo, como el folleto que viene en la caja de un juguete
+   IDEA: hoja de instrucciones de un juguete infantil
+   PICTURE: la mascota (león) dentro de una casita, todo se queda en tu móvil
+   COLOUR and TYPE: naranja Mimitos #ff9a4d, crema #fff6ea, tinta marrón; Baloo 2 para títulos
+   LAYOUT: una columna de lectura con la respuesta corta arriba */
+:root{color-scheme:light dark;--bg:light-dark(#fff6ea,#1c140e);--ink:light-dark(#3b2414,#f6e6d6);--soft:light-dark(#7a5536,#cdb39c);--card:light-dark(#ffffff,#2a1f17);--acc:#ff9a4d;--line:light-dark(#f0dcc6,#3d2e22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,6vw,48px)}
+h2{font-size:22px;margin:34px 0 8px}
+.top{background:linear-gradient(160deg,#ffd29a,#ff9a4d);color:#3b2414;padding:clamp(28px,5vw,56px) max(5vw,18px)}
+.top .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:24px;align-items:center}
+.top p{margin:10px 0 0;font-size:18px}
+.top svg{width:150px;height:150px}
+main{max-width:760px;margin:0 auto;padding:8px max(5vw,18px) 56px}
+.short{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px 22px;margin-top:26px}
+.short b{color:var(--acc)}
+ul{padding-left:22px}li{margin:6px 0}
+.mail{font-weight:700;overflow-wrap:anywhere}
+small{color:var(--soft);font-size:14px}
+@media(max-width:600px){.top .in{grid-template-columns:1fr}.top svg{width:110px;height:110px;order:-1}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700&display=swap">
+</head>
+<body>
+<header class="top"><div class="in">
+  <div>
+    <h1>Política de privacidad de Mimitos</h1>
+    <p>Mimitos es un juego de cuidar a una mascota virtual. No pide cuentas ni datos personales, y la partida se queda en tu móvil.</p>
+  </div>
+  <svg viewBox="0 0 150 150" aria-hidden="true">
+    <path d="M18 70 L75 22 L132 70 V132 H18 Z" fill="#fff6ea" stroke="#3b2414" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="58" y="96" width="34" height="36" rx="6" fill="#ff9a4d" stroke="#3b2414" stroke-width="4"/>
+    <g transform="translate(75 70)">
+      <circle r="30" fill="#c96f2c" stroke="#3b2414" stroke-width="4"/>
+      <circle r="21" fill="#f2b84b" stroke="#3b2414" stroke-width="3"/>
+      <circle cx="-7" cy="-3" r="3.5" fill="#3b2414"/><circle cx="7" cy="-3" r="3.5" fill="#3b2414"/>
+      <path d="M-5 7 Q0 12 5 7" stroke="#3b2414" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+  </svg>
+</div></header>
+<main>
+  <div class="short">
+    <p><b>En pocas palabras:</b> tu partida se queda en tu móvil y nosotros no la vemos. El juego tiene anuncios solo si tú quieres verlos (para duplicar un premio o ganar monedas), y esos anuncios los sirve Google sin personalizarlos. No hay compras dentro de la app.</p>
+  </div>
+
+  <h2>Qué datos usa el juego</h2>
+  <ul>
+    <li><b>Tu partida</b> (nombre de la mascota, nivel, monedas, ropa, muebles, trofeos…) se guarda solo dentro del móvil, en la memoria de la app. Nosotros no podemos verla.</li>
+    <li><b>Los avisos</b> («tiene hambre», «tu recompensa diaria te espera»…) los programa el propio móvil. No pasan por internet. Puedes quitarlos en los ajustes del juego o del móvil.</li>
+    <li><b>La vibración</b> solo se usa para dar respuesta al tocar en algunos juegos.</li>
+  </ul>
+
+  <h2>Anuncios</h2>
+  <p>Mimitos no muestra anuncios por sorpresa. Solo aparece uno cuando tú pulsas un botón para verlo: «Duplicar» al acabar un juego o «+» junto a las monedas. Si no pulsas, no hay anuncio.</p>
+  <ul>
+    <li>Los anuncios los sirve <b>Google AdMob</b>. Para mostrar el anuncio, contarlo y evitar trampas, Google recibe datos técnicos del móvil, como el modelo, la versión de Android, el idioma y la dirección IP.</li>
+    <li>Le pedimos a Google que trate todas las peticiones como <b>dirigidas a niños</b>: así no muestra anuncios personalizados ni usa lo que hagas para seguirte en otras apps.</li>
+    <li>El juego <b>no usa el identificador de publicidad</b> del móvil: no tiene permiso para leerlo.</li>
+    <li>Nosotros no recibimos nada de esto; solo vemos cuántos anuncios se han visto en total.</li>
+  </ul>
+  <p>Puedes leer cómo usa Google estos datos en <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+  <h2>Copia de seguridad del móvil</h2>
+  <p>Si tienes activada la copia de seguridad de Android en tu cuenta de Google, el móvil puede incluir la partida en esa copia para que no la pierdas al cambiar de teléfono. Eso lo gestiona Google según la configuración de tu móvil; nosotros no recibimos nada.</p>
+
+  <h2>Si nos escribes</h2>
+  <p>En Ajustes está «Danos tu opinión». Al pulsar enviar se abre tu aplicación de correo con el mensaje ya escrito, y solo se manda si tú lo envías. En ese caso recibimos tu dirección de correo y lo que escribas, y lo usamos únicamente para leer tu opinión y, si hace falta, contestarte. No lo compartimos con nadie. Si quieres que borremos tus correos, pídelo en la misma dirección.</p>
+
+  <h2>Niños</h2>
+  <p>Mimitos está pensado para que lo pueda usar cualquier edad, también niños. Por eso no pide datos personales, no tiene chat ni contacto con otras personas, y los anuncios solo salen si se pulsa el botón, siempre sin personalizar.</p>
+
+  <h2>Cambios</h2>
+  <p>Si en el futuro el juego cambia algo de esto, actualizaremos esta página antes de publicar esa versión y cambiaremos la fecha de abajo.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier duda sobre privacidad: <span class="mail">mimoyaapps@gmail.com</span></p>
+  <p><small>Última actualización: 12 de diciembre de 2026</small></p>
+</main>
+</body>
+</html>
